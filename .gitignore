@@ -1,34 +1,24 @@
-# dependencies
-node_modules/
-npm-debug.log
-yarn-error.log
-pnpm-debug.log
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
 
-# local env files
-.env.local
-.env.*.local
+# Node dependencies
+node_modules
 
-# Log files
+# Logs
 logs
 *.log
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
-# OS
+# Misc
 .DS_Store
-Thumbs.db
+.fleet
+.idea
 
-# Build output
-dist/
-build/
-
-# Testing
-coverage/
+# Local env files
+.env
+.env.*
+!.env.example
