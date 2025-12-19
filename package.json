@@ -10,8 +10,10 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "isomorphic-dompurify": "^2.34.0",
     "nuxt": "^4.2.2",
     "vue": "^3.5.25",
+    "vue-dompurify-html": "^5.3.0",
     "vue-router": "^4.6.4"
   }
 }
